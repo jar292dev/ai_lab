@@ -64,7 +64,7 @@ Los títulos y enlaces salen del índice del curso. Solo se abrió la primera le
 
 ## Qué cubre en el lab
 
-- [Claude API](../../herramientas/claude-api/README.md) — llamadas a la API, modelos y herramientas.
+- [Claude API](../../herramientas/anthropic/claude-api/README.md) — llamadas a la API, modelos y herramientas.
 - [Agentes](../../componentes/agentes/README.md) — el bucle del agente.
 
 ## Relacionado

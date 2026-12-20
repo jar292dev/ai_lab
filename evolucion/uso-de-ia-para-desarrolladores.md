@@ -182,11 +182,10 @@ Criterio de este lab, no una fuente externa:
 ## Relacionado
 
 - [Evolución del uso de IA](README.md) — índice de la carpeta y enfoque de la narrativa.
-- [Tendencias](tendencias/README.md) — hacia dónde apuntan las etapas 6 a 9, planteado como hipótesis fechadas.
 - [Componentes](../componentes/README.md) — las piezas que se describen en la etapa 8 (hooks, skills, subagentes, harness).
 - [Qué es un modelo de IA](../fundamentos/modelo-de-ia.md) — el concepto de modelo sobre el que se apoyan todas las etapas.
 - [Diagrama: bucle del agente](../diagramas/bucle-del-agente.md) — el ciclo de la sección *Agentic loop*, reutilizable en otras notas.
-- [Glosario](../glosario/README.md) — definiciones de los términos que aparecen aquí.
+- [Glosario](../GLOSARIO.md) — definiciones de los términos que aparecen aquí.
 
 <!-- retroenlaces:inicio -->
 <!-- retroenlaces:fin -->

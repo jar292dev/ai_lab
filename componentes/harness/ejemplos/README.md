@@ -1,7 +1,7 @@
 ---
 titulo: Ejemplos de harness
-fecha-verificacion: 2026-12-01
-fuente: n/a
+fecha-verificacion: 2026-12-20
+fuente: ejemplos del lab y ai_vault/Ejemplos
 version: n/a
 ---
 
@@ -9,9 +9,16 @@ version: n/a
 
 # Ejemplos de harness
 
-Copias **saneadas y fechadas** de configuración real: instrucciones, agentes, subagentes, skills, hooks, comandos y `settings.json`.
+Copias **saneadas y fechadas** de instrucciones y configuraciones de herramientas agénticas.
 
-## Estructura de un ejemplo
+## OpenCode
+
+- [Harness base](opencode-base/README.md) con instrucciones de proyecto.
+- [Harness con permisos](opencode-permisos/README.md) con reglas y compactación.
+- [Harness con MCP](opencode-mcp/README.md) con servidores locales y remotos.
+- [Harness con subagente](opencode-subagente/README.md) con un revisor de solo lectura.
+
+## Estructura de un ejemplo de Claude Code
 
 ```
 <ejemplo>/
@@ -20,7 +27,7 @@ Copias **saneadas y fechadas** de configuración real: instrucciones, agentes, s
 └── dot-claude/           réplica de .claude/: settings.json, agents/, skills/, hooks/, commands/
 ```
 
-## Cómo instalar un ejemplo
+## Cómo instalar un ejemplo de Claude Code
 
 Copia su contenido a **otro** proyecto o a `~/.claude/`, renombrando `dot-claude/` a `.claude/` y `CLAUDE.ejemplo.md` a `CLAUDE.md`. No lo hagas dentro de este repositorio: se activaría sobre el lab.
 
@@ -34,4 +41,5 @@ Copia su contenido a **otro** proyecto o a `~/.claude/`, renombrando `dot-claude
 
 ## Relacionado
 
-- [Ejemplos del Agent SDK](../../../herramientas/agent-sdk/ejemplos/README.md) — un ejemplo propio con la misma convención de `dot-claude/`, para usar agentes desde código.
+- [Ejemplos del Agent SDK](../../../herramientas/anthropic/agent-sdk/ejemplos/README.md) — un ejemplo propio con la misma convención de `dot-claude/`, para usar agentes desde código.
+- [Harness](../README.md) describe las piezas que reúnen los ejemplos.

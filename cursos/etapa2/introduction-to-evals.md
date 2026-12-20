@@ -52,7 +52,7 @@ Los títulos y enlaces salen del índice del curso. Solo se abrió la primera le
 ## Qué cubre en el lab
 
 - [Experimentos](../../experimentos/README.md) — donde se pondrán a prueba las evaluaciones.
-- [Claude API](../../herramientas/claude-api/README.md) — uso de la API y los modelos.
+- [Claude API](../../herramientas/anthropic/claude-api/README.md) — uso de la API y los modelos.
 
 ## Relacionado
 

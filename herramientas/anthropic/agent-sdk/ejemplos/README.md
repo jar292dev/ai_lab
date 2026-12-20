@@ -5,7 +5,7 @@ fuente: n/a
 version: n/a
 ---
 
-[AI Lab](../../../README.md) › [Herramientas](../../README.md) › [Agent SDK](../README.md) › Ejemplos
+[AI Lab](../../../../README.md) › [Herramientas](../../../README.md) › [Anthropic](../../README.md) › [Agent SDK](../README.md) › Ejemplos
 
 # Ejemplos del Agent SDK
 
@@ -36,7 +36,7 @@ Código y configuración para reproducir lo que explican las notas de [Agent SDK
 ## Relacionado
 
 - [Agent SDK](../README.md) — las notas que explican lo que muestran estos ejemplos.
-- [Ejemplos de harness](../../../componentes/harness/ejemplos/README.md) — la misma convención de `dot-claude/` para copias de configuración real.
+- [Ejemplos de harness](../../../../componentes/harness/ejemplos/README.md) — la misma convención de `dot-claude/` para copias de configuración real.
 
 <!-- retroenlaces:inicio -->
 <!-- retroenlaces:fin -->

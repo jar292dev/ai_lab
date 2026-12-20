@@ -107,7 +107,7 @@ flowchart TD
 - [Contexto y ventana de contexto](contexto.md) — la memoria de trabajo y por qué más contexto no es mejor contexto.
 - [Prompting](prompting.md) — cómo pedir con claridad y dar permiso para decir «no sé».
 - [Capacidades y limitaciones de la IA](../cursos/etapa1/ai-capabilities-and-limitations.md) — ficha del curso en el que se apoya la parte de causas.
-- [Glosario](../glosario/README.md) — definiciones breves de *Hallucination*, *Grounding* y *RAG*.
+- [Glosario](../GLOSARIO.md) — definiciones breves de *Hallucination*, *Grounding* y *RAG*.
 
 <!-- retroenlaces:inicio -->
 <!-- retroenlaces:fin -->

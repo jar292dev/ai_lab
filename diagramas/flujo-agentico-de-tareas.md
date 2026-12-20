@@ -33,8 +33,8 @@ El orquestador acaba en el informe. El despliegue lo hace el pipeline del proyec
 
 ## Relacionado
 
-- [Flujo de tareas automatizado con el Agent SDK](../herramientas/agent-sdk/flujo-de-tareas-automatizado.md) — la nota que explica cada etapa y cada decisión.
-- [Orquestador de tareas (ejemplo)](../herramientas/agent-sdk/ejemplos/orquestador-de-tareas/README.md) — una implementación mínima de este flujo.
+- [Flujo de tareas automatizado con el Agent SDK](../herramientas/anthropic/agent-sdk/flujo-de-tareas-automatizado.md) — la nota que explica cada etapa y cada decisión.
+- [Orquestador de tareas (ejemplo)](../herramientas/anthropic/agent-sdk/ejemplos/orquestador-de-tareas/README.md) — una implementación mínima de este flujo.
 - [Bucle del agente](bucle-del-agente.md) — el ciclo interno de cada etapa, que este flujo envuelve en otro externo.
 
 <!-- retroenlaces:inicio -->

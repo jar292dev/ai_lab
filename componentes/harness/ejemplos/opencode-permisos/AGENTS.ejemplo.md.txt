@@ -1,0 +1,19 @@
+# AGENTS.md — ejemplo
+
+Proyecto de ejemplo para el harness con permisos explícitos.
+
+## Stack
+
+- Pendiente: lenguaje, framework y versión.
+
+## Comandos
+
+- `git status` — estado del árbol de trabajo.
+- `git diff` — cambios sin confirmar.
+- `npm test` — ejecuta los tests.
+
+## Reglas
+
+- No modificar nada fuera del proyecto.
+- No commitear ni pushear sin pedir permiso.
+- Los tests se ejecutan antes de dar un cambio por terminado.

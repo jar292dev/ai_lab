@@ -7,7 +7,7 @@ Plantillas para escribir en el lab. No confundir con las [plantillas de IA](../.
 | Plantilla | Para crear | Dónde va |
 |---|---|---|
 | [resumen-curso.md](resumen-curso.md) | Resumen de un curso | `cursos/<etapa>/<curso>.md` |
-| [experimento.md](experimento.md) | Experimento | `experimentos/NNN-<slug>/README.md` |
+| [experimento.md](experimento.md) | Experimento | `experimentos/<herramienta>/NNN-<slug>/README.md` |
 | [ejemplo.md](ejemplo.md) | Ejemplo de un componente | `componentes/<componente>/ejemplos/<ejemplo>/README.md` |
 
-Todas incluyen la miga de pan, la sección `Relacionado` y las marcas de retroenlaces que exige [CLAUDE.md](../../CLAUDE.md#navegación-y-enlaces).
+Cada curso se documenta en un solo archivo. Las plantillas incluyen la miga de pan y una sección `Relacionado` para los enlaces que aporten contexto.

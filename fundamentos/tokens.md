@@ -87,7 +87,7 @@ La documentación consultada **no da**:
 
 - [Qué es un modelo de IA](modelo-de-ia.md) — el concepto de modelo, que lee y produce tokens, no palabras.
 - [Contexto y ventana de contexto](contexto.md) — qué entra en el contexto y qué pasa cuando se llena la ventana que se mide en tokens.
-- [Glosario](../glosario/README.md#t) — definiciones breves de *Token* y *Tokenization*.
+- [Glosario](../GLOSARIO.md#t) — definiciones breves de *Token* y *Tokenization*.
 - [Capacidades y limitaciones de la IA](../cursos/etapa1/ai-capabilities-and-limitations.md) — ficha del curso que parte de la predicción del siguiente token.
 
 <!-- retroenlaces:inicio -->

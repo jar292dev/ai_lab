@@ -103,7 +103,7 @@ Comandos que se ejecutan en puntos del ciclo de vida de Claude Code y que son **
 
 ## Qué cubre en el lab
 
-- [Claude Code (producto)](../../herramientas/claude-code/README.md) — dónde se desarrollará la instalación, la CLI y los permisos (lecciones 1 a 6).
+- [Claude Code (producto)](../../herramientas/anthropic/claude-code/README.md) — dónde se desarrollará la instalación, la CLI y los permisos (lecciones 1 a 6).
 - [Memoria y contexto](../../componentes/memoria/README.md) — `CLAUDE.md` y la gestión del contexto (lecciones 6 y 8).
 - [Subagentes](../../componentes/subagentes/README.md) — lección 9.
 - [Skills](../../componentes/skills/README.md) — lección 10.
@@ -111,7 +111,7 @@ Comandos que se ejecutan en puntos del ciclo de vida de Claude Code y que son **
 - [Hooks](../../componentes/hooks/README.md) — lección 12.
 - [Permisos](../../componentes/permisos/README.md) — los modos de permisos (lecciones 1, 2 y 4).
 - [Uso de IA para desarrolladores](../../evolucion/uso-de-ia-para-desarrolladores.md) — el bucle agéntico y los agentes de terminal (etapa 6).
-- [Glosario](../../glosario/README.md) — definiciones de los términos que aparecen aquí.
+- [Glosario](../../GLOSARIO.md) — definiciones de los términos que aparecen aquí.
 
 ## Qué he aplicado
 

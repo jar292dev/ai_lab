@@ -1,0 +1,18 @@
+# AGENTS.md — ejemplo
+
+Proyecto de ejemplo para el harness con servidores MCP.
+
+## Stack
+
+- Pendiente: lenguaje, framework y versión.
+
+## Comandos
+
+- `opencode mcp list` — estado de los servidores configurados.
+- `npm test` — ejecuta los tests.
+
+## Reglas
+
+- No añadir un servidor MCP sin justificar qué herramienta aporta.
+- No escribir claves en la configuración: usar `{env:VARIABLE}`.
+- Un servidor que no se usa se deja con `disabled: true`, no se borra a la ligera.

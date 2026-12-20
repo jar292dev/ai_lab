@@ -51,8 +51,8 @@ Para convertirla en una ficha verificada hace falta el contenido de la página, 
 ## Qué cubre en el lab
 
 - [MCP](../../componentes/mcp/README.md) — el módulo 3 lo menciona en el título.
-- [Claude API](../../herramientas/claude-api/README.md) — prompting y uso de herramientas (módulo 2).
-- [Claude Code (producto)](../../herramientas/claude-code/README.md) — módulo 3.
+- [Claude API](../../herramientas/anthropic/claude-api/README.md) — prompting y uso de herramientas (módulo 2).
+- [Claude Code (producto)](../../herramientas/anthropic/claude-code/README.md) — módulo 3.
 - [Experimentos](../../experimentos/README.md) — donde se pondrán a prueba las evaluaciones del módulo 4.
 
 ## Relacionado

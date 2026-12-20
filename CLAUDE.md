@@ -1,6 +1,6 @@
 # CLAUDE.md — AI Lab
 
-Laboratorio personal de aprendizaje y documentación sobre IA, centrado en la tecnología de Anthropic: resúmenes de sus cursos de formación, estándares, herramientas, ejemplos y experimentos.
+Laboratorio personal de aprendizaje sobre IA y herramientas agénticas. Reúne fundamentos, formación de Anthropic, configuraciones de ejemplo y experimentos organizados por herramienta.
 
 ## Módulo de stack
 
@@ -10,43 +10,36 @@ Si despachas un subagente que va a escribir contenido aquí, pásale en el promp
 
 ## Comandos
 
-Todavía no hay ninguno. Los scripts de `scripts/` (TypeScript sobre Node) se declararán aquí cuando existan: control de frescura, comprobación de enlaces y comprobación del glosario. No inventes un comando de verificación mientras no esté en esta tabla.
+La utilidad de copias usa Python y se documenta en [backups/README.md](backups/README.md). Sus pruebas se ejecutan desde la raíz con `python -B -m unittest discover -s backups/tests`.
 
 ## Estructura
 
 ```
 fundamentos/          conceptos generales de IA y LLMs
 evolucion/            cómo ha cambiado el uso de IA: de chat y prompts al harness actual
-  tendencias/         hacia dónde va
 cursos/               resúmenes de cursos de Anthropic: cursos/<etapa>/<curso>.md
-estandares/           MCP, Agent Skills, OWASP LLM, NIST AI RMF, AI Act
-herramientas/         los productos y su uso concreto
-  claude-api/         API, tool use, caching, modelos
-  claude-code/        CLI, instalación, settings
-  agent-sdk/          Agent SDK
+herramientas/         los productos y su uso, agrupados por proveedor
+  anthropic/          Claude API, Claude Code y Agent SDK
 componentes/          piezas con las que se construye un sistema
-  <componente>/       README.md + documentos por tema + ejemplos/
+  <componente>/       README.md y, cuando existan, notas y ejemplos propios
   harness/ejemplos/   copias saneadas de configuración real
-glosario/             documento único: términos por letra, definiciones de máximo 2 líneas
-experimentos/         NNN-slug/: hipótesis, método, resultado, conclusión
-diagramas/            fuentes Mermaid reutilizables
-novedades/            registro cronológico de cambios de Anthropic
-referencias/          enlaces oficiales y bibliografía
+GLOSARIO.md           documento único: términos por letra, definiciones de máximo 2 líneas
+experimentos/         <herramienta>/NNN-slug/: pruebas, código y resultados
+backups/              copia y restauración local de configuraciones (Python)
 _meta/plantillas/     plantillas para escribir en el lab
-scripts/              utilidades TypeScript/Node
-specs/                specs y planes del flujo SDD
+diagramas/            fuentes Mermaid reutilizables
 ```
 
-Reparto entre carpetas: el **concepto y sus ejemplos** viven en `componentes/`; lo **específico del producto** (dónde se configura, flags) en `herramientas/` (`claude-code/`, `claude-api/`...). Cada uno enlaza al otro y no repite contenido.
+Reparto entre carpetas: el **concepto y sus ejemplos** viven en `componentes/`; lo **específico del producto** (dónde se configura, flags) en `herramientas/<proveedor>/<herramienta>/`. Cada uno enlaza al otro y no repite contenido.
 
 ## Contenido
 
 - **Idioma:** español, con los términos técnicos en inglés (*prompt*, *tool use*, *hook*).
-- **Frontmatter obligatorio** en cada documento: `titulo`, `fecha-verificacion`, `fuente`, `version` (modelo o herramienta a la que se refiere). Plantillas en `_meta/plantillas/`.
+- **Frontmatter de las notas del lab:** `titulo`, `fecha-verificacion`, `fuente` y `version` (modelo o herramienta a la que se refiere). Si la versión no consta, indícalo expresamente. Los índices muestran el estado de lectura o de validación cuando aporta información. Plantillas en `_meta/plantillas/`.
 - **Los datos de IA caducan.** Un dato sin `fecha-verificacion` es desinformación. Nombres de modelos, funciones de Claude Code y precios se contrastan con la documentación oficial antes de afirmarlos; no se escriben de memoria. Lo no contrastado se marca como tal en el propio texto.
-- **Resúmenes de cursos con palabras propias, nunca copiados**, y con la URL oficial del curso como fuente.
-- **Una sola copia de cada cosa.** Los cursos viven solo en `cursos/<etapa>/<curso>.md`; las demás carpetas enlazan. Igual con los ficheros de harness: la copia real está en `componentes/harness/ejemplos/`.
-- **Glosario: un único documento, `glosario/README.md`, sin fuentes.** Una entrada por término con una definición de **máximo 2 líneas** (unos 200 caracteres), con palabras propias y atemporal: sin cifras, precios ni funciones de producto que caduquen. Sin fuentes, secciones `Relacionado` ni retroenlaces, y sin una nota por término. Único enlace permitido: el del nombre del término a la nota del proyecto que lo desarrolla (`componentes/`, `herramientas/`, `evolucion/`...), y solo si esa nota existe; un término sin nota va sin enlace. Se mantiene en el mismo cambio: al añadir un término cuya nota ya existe, o al crear una nota sobre un término que ya está en el glosario, se enlaza (y si la nota se elimina o renombra, se actualiza el enlace). Lo que necesite desarrollo o fuentes va en `fundamentos/`, `componentes/` o `cursos/`. Orden alfabético por el nombre inglés, agrupado por letra inicial (puntuación como espacio, Ñ tras N); se mantiene a mano mientras no exista un script de comprobación.
+- **Una nota por curso**, en `cursos/<etapa>/<curso>.md`, con las lecciones y conceptos en el mismo archivo. Resume con palabras propias y cita la URL oficial del curso.
+- **Una copia de cada ejemplo.** Usa `componentes/harness/ejemplos/` para configuraciones reutilizables, el índice de una herramienta para ejemplos que enseñan su uso y `experimentos/` para pruebas con método y resultados. Enlaza la copia desde las notas que la necesiten.
+- **Glosario: un único documento, `GLOSARIO.md`, sin fuentes.** Una entrada por término con una definición de **máximo 2 líneas** (unos 200 caracteres), con palabras propias y atemporal: sin cifras, precios ni funciones de producto que caduquen. Sin fuentes, secciones `Relacionado` ni retroenlaces, y sin una nota por término. Único enlace permitido: el del nombre del término a la nota del proyecto que lo desarrolla (`componentes/`, `herramientas/`, `evolucion/`...), y solo si esa nota existe; un término sin nota va sin enlace. Se mantiene en el mismo cambio: al añadir un término cuya nota ya existe, o al crear una nota sobre un término que ya está en el glosario, se enlaza (y si la nota se elimina o renombra, se actualiza el enlace). Lo que necesite desarrollo o fuentes va en `fundamentos/`, `componentes/` o `cursos/`. Orden alfabético por el nombre inglés, agrupado por letra inicial (puntuación como espacio, Ñ tras N); se mantiene a mano mientras no exista un script de comprobación.
 - **Nombre de un término: inglés correcto primero, español entre paréntesis.** Formato `Nombre inglés (nombre español)`, y si hay sigla, `Nombre inglés, SIGLA (nombre español)`: *Hallucination (alucinación)*, *Large language model, LLM (modelo de lenguaje grande)*, *Artificial intelligence, AI (inteligencia artificial, IA)* (si la sigla española difiere, va dentro del paréntesis). Se aplica **siempre** que se muestre el nombre como término: la entrada del glosario y la primera mención en cualquier documento. Reglas:
   - El nombre inglés se escribe como lo escribe la documentación oficial (`CLAUDE.md`, `Claude Code`, `README.md`, *fine-tuning*), no como lo escribió quien lo pidió.
   - **Nombre propio o idéntico en español → sin paréntesis** (`Claude Code`, `CLAUDE.md`, *token*). No se inventa una traducción que nadie usa.
@@ -62,19 +55,15 @@ Reparto entre carpetas: el **concepto y sus ejemplos** viven en `componentes/`; 
 
 El repositorio se lee en GitHub, así que la navegación debe funcionar ahí. Reglas:
 
-- **Solo enlaces relativos de Markdown con la extensión** (`../hooks/README.md`, `hook.md`). Nunca `[[wikilinks]]` (GitHub no los renderiza), ni URL absolutas al propio repo (se rompen al cambiar de rama o de fork). Las anclas siguen las de GitHub (`#guía-de-decisión`).
+- **Enlaces internos relativos de Markdown**, a un archivo o a una carpeta (`../hooks/README.md`, `hook.md`, `../hooks/`). Las anclas siguen las de GitHub (`#guía-de-decisión`).
 - **Miga de pan** al principio de cada documento (tras el frontmatter): `[AI Lab](../README.md) › [Componentes](README.md) › Hooks`. En los `README.md` ya está insertada; en un documento nuevo se pone al crearlo. Las plantillas de `_meta/plantillas/` la incluyen.
-- **Cada carpeta tiene un `README.md` que es su índice**: enlaza a todo lo que contiene. Un documento nuevo se añade a ese índice en el mismo cambio.
-- **Sección `Relacionado` obligatoria** en cada documento (salvo el glosario, que no lleva referencias), con una línea de motivo por enlace (no solo la lista de enlaces). Es la **única fuente de verdad** de las relaciones: no se duplican en el frontmatter, donde divergirían.
-- **Reciprocidad:** si A enlaza a B por una relación de pares, B enlaza a A. Cuando exista el script, calculará y escribirá los retroenlaces («Mencionado en») entre marcas `<!-- retroenlaces:inicio -->` y `<!-- retroenlaces:fin -->`; nada de editar a mano lo que haya entre ellas.
-- **Secuencias** (módulos de un curso, etapas de `evolucion/`): al pie, `← Anterior · Índice · Siguiente →`.
-- **Sin huérfanos:** todo documento debe tener al menos un enlace entrante desde el índice de su carpeta. Un documento sin enlaces entrantes no existe para quien navega.
+- **Índices:** añade cada nota al índice temático desde el que se llega a ella. Un índice puede agrupar varias carpetas de una misma sección.
+- **Relacionado:** añade esta sección cuando haya enlaces que amplíen el tema e indica por qué interesa cada destino. Omite las secciones vacías y enlaza en ambos sentidos cuando ayude a navegar entre notas complementarias.
 - **Cursos ↔ temas:** los resúmenes viven en `cursos/<etapa>/<curso>.md`; los componentes enlazan a ellos, y cada curso enlaza de vuelta a lo que cubre.
 
 ## Artefactos
 
-- **Specs y planes:** `specs/` — `NNN-<slug>-spec.md` y `NNN-<slug>-plan.md`. Nunca en `docs/superpowers/specs/`.
-- **Experimentos:** `experimentos/NNN-<slug>/` con la plantilla `_meta/plantillas/experimento.md`.
+- **Experimentos:** `experimentos/<herramienta>/NNN-<slug>/` con la plantilla `_meta/plantillas/experimento.md`.
 - **Código de ejemplos:** TypeScript, autocontenido, con su propio `README.md`.
 
 ## Restricciones de este repositorio
@@ -87,11 +76,8 @@ El repositorio se lee en GitHub, así que la navegación debe funcionar ahí. Re
 
 ## Deuda conocida
 
-Verificado el 2026-11-30. Repositorio recién creado: estructura y READMEs mínimos, sin contenido real.
-
 | Tema | Estado | Dónde |
 |---|---|---|
-| Cursos de Claude Academy: 1 resumido y 17 en esquema (lecciones sin leer; el itinerario Developer – Foundations, sin verificar) | Pendiente de leer y resumir | `cursos/README.md` |
-| Scripts (frescura, enlaces, glosario) | Sin escribir | `scripts/README.md` |
+| Fichas de Claude Academy | Estado por curso en el índice | `cursos/README.md` |
 | Escaneo de secretos antes de commitear | Sin configurar | `.gitignore` solo cubre nombres de fichero |
 | Skills propias del lab (`.claude/skills/`) | Sin crear | — |

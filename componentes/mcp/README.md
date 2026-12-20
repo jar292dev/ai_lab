@@ -1,7 +1,7 @@
 ---
 titulo: MCP
-fecha-verificacion: 2026-11-30
-fuente: n/a
+fecha-verificacion: 2026-12-20
+fuente: Agentes/MCP.md (ai_vault)
 version: n/a
 ---
 
@@ -9,20 +9,24 @@ version: n/a
 
 # MCP
 
-Model Context Protocol: cómo se conectan herramientas y datos externos al modelo. La especificación vive en [estandares/](../../estandares/README.md).
+Cómo se conectan herramientas y datos externos al modelo mediante MCP.
 
 ## Qué es
 
+*Model Context Protocol, MCP* (protocolo de contexto de modelo) estandariza cómo se conectan aplicaciones de IA con servidores que exponen herramientas, recursos o prompts. Consulta el [glosario](../../GLOSARIO.md) para la definición breve.
+
 ## Cuándo usarlo y cuándo no
+
+Úsalo para integrar capacidades externas que pueden reutilizar varios clientes. Activa los servidores que aporten una capacidad concreta y considera qué datos quedan expuestos.
 
 ## Anatomía
 
-## Documentos
-
-_Aún no hay documentos por tema._
+La aplicación anfitriona coordina clientes MCP. Cada cliente mantiene la conexión con un servidor y usa las capacidades que ambos soportan.
 
 ## Ejemplos
 
-Ver [ejemplos/](ejemplos/).
+[Ejemplo de MCP de OpenCode](../harness/ejemplos/opencode-mcp/README.md).
 
 ## Relacionado
+
+- [Ejemplo de OpenCode con MCP](../harness/ejemplos/opencode-mcp/README.md) conserva ejemplos de declaraciones locales y remotas.

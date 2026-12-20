@@ -5,7 +5,7 @@ fuente: https://code.claude.com/docs/en/agent-sdk (páginas agent-loop, subagent
 version: Claude Agent SDK para TypeScript (@anthropic-ai/claude-agent-sdk 0.3.334)
 ---
 
-[AI Lab](../../README.md) › [Herramientas](../README.md) › [Agent SDK](README.md) › Flujo de tareas automatizado
+[AI Lab](../../../README.md) › [Herramientas](../../README.md) › [Anthropic](../README.md) › [Agent SDK](README.md) › Flujo de tareas automatizado
 
 # Flujo de tareas automatizado con el Agent SDK
 
@@ -15,7 +15,7 @@ Cómo montar un flujo en el que **tú solo creas tareas** y un conjunto de agent
 
 Un **orquestador** (un programa, no un agente) recoge tareas de una cola y, para cada una, lanza agentes en un orden fijo. Cada etapa es una llamada a `query()` con su agente, sus herramientas y sus topes. El orquestador lee el resultado de cada etapa y decide: seguir, reintentar, pausar o parar.
 
-[Diagrama: flujo agéntico de tareas](../../diagramas/flujo-agentico-de-tareas.md)
+[Diagrama: flujo agéntico de tareas](../../../diagramas/flujo-agentico-de-tareas.md)
 
 ## Cuándo usarlo y cuándo no
 
@@ -89,10 +89,10 @@ El agente produce cambios candidatos y la ruta a producción sigue siendo la de 
 
 - [Qué es el Agent SDK](que-es-el-agent-sdk.md) — las opciones y los tipos de resultado que usa este flujo.
 - [Orquestador de tareas (ejemplo)](ejemplos/orquestador-de-tareas/README.md) — una implementación mínima de este flujo, con sus agentes y su configuración.
-- [Diagrama: flujo agéntico de tareas](../../diagramas/flujo-agentico-de-tareas.md) — el recorrido completo de una tarea.
-- [Harness](../../componentes/harness/README.md) — este flujo es un harness que opera sin supervisión permanente.
-- [Subagentes](../../componentes/subagentes/README.md) — cada etapa usa un agente con herramientas y contexto propios.
-- [Bucle del agente](../../diagramas/bucle-del-agente.md) — el ciclo interno de cada etapa.
+- [Diagrama: flujo agéntico de tareas](../../../diagramas/flujo-agentico-de-tareas.md) — el recorrido completo de una tarea.
+- [Harness](../../../componentes/harness/README.md) — este flujo es un harness que opera sin supervisión permanente.
+- [Subagentes](../../../componentes/subagentes/README.md) — cada etapa usa un agente con herramientas y contexto propios.
+- [Bucle del agente](../../../diagramas/bucle-del-agente.md) — el ciclo interno de cada etapa.
 
 <!-- retroenlaces:inicio -->
 <!-- retroenlaces:fin -->

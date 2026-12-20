@@ -1,0 +1,21 @@
+# AGENTS.md — ejemplo
+
+Plantilla mínima de instrucciones. Cópiala a la raíz de tu proyecto y ajusta el stack y los comandos.
+
+## Stack
+
+- Pendiente: lenguaje, framework y versión.
+
+## Comandos
+
+- `npm test` — ejecuta los tests.
+- `npm run lint` — ejecuta el lint.
+- `npm run build` — compila.
+
+## Reglas
+
+- Español en la documentación; inglés en el código y los commits.
+- No instalar dependencias sin aprobación.
+- Todo cambio lleva su test.
+- No commitear ni pushear sin pedir permiso.
+- No tocar configuración de herramientas de terceros.

@@ -38,7 +38,7 @@ El entrenamiento es caro y ocurre **antes** de que nadie use el modelo.
 
 ## Cómo se usa: la inferencia
 
-Usar un modelo ya entrenado se llama **inference (inferencia)**: se le da una entrada y genera una salida. En ese momento, como concepto general, **los pesos no cambian**, y lo que varía entre una llamada y otra es solo lo que recibe como entrada, es decir, su [contexto](../glosario/README.md#c).
+Usar un modelo ya entrenado se llama **inference (inferencia)**: se le da una entrada y genera una salida. En ese momento, como concepto general, **los pesos no cambian**, y lo que varía entre una llamada y otra es solo lo que recibe como entrada, es decir, su [contexto](../GLOSARIO.md#c).
 
 > **No consta de forma explícita en la documentación consultada.** Ninguna página afirma que los pesos no cambian al usar el modelo, que el modelo no aprende de las conversaciones ni que la API no guarde estado. Lo que sí indica, y es coherente con ello, es que cada identificador de modelo es una **instantánea fija** y que la memoria entre conversaciones la aportan las aplicaciones mediante herramientas, no el modelo. El glosario tampoco define «inferencia» como entrada propia.
 
@@ -130,12 +130,13 @@ Tampoco se leyeron las páginas enlazadas sobre identificadores y versiones, sob
 
 ## Relacionado
 
+- [Ajuste fino, destilación y cuantización](modelos-y-entrenamiento.md) compara técnicas de adaptación y sus efectos.
 - [Tokens y tokenización](tokens.md) — la unidad en la que el modelo lee y escribe texto, con cómo se cuenta y qué se factura.
 - [Límites y alucinaciones](limites-y-alucinaciones.md) — dónde falla un modelo y cómo reducir los errores.
 - [Prompting](prompting.md) — cómo se le pide algo a un modelo y por qué su respuesta depende de ello.
 - [Contexto y ventana de contexto](contexto.md) — la memoria de trabajo del modelo durante la inferencia.
 - [Diagrama: modelo, harness y agente](../diagramas/modelo-harness-agente.md) — el modelo dentro de un harness, reutilizable en otras notas.
-- [Glosario](../glosario/README.md#m) — la definición breve de *Model (modelo)* y de los términos de este documento.
+- [Glosario](../GLOSARIO.md#m) — la definición breve de *Model (modelo)* y de los términos de este documento.
 - [Evolución del uso de IA para desarrolladores](../evolucion/uso-de-ia-para-desarrolladores.md) — cómo se ha pasado de usar un modelo en un chat a rodearlo de un harness y agentes.
 - [Capacidades y limitaciones de la IA](../cursos/etapa1/ai-capabilities-and-limitations.md) — ficha del curso que profundiza en qué hacen bien y mal los modelos de lenguaje.
 - [Harness](../componentes/harness/README.md) — lo que rodea a un modelo para convertirlo en agente.

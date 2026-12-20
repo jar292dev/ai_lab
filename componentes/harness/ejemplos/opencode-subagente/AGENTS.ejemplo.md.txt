@@ -1,0 +1,18 @@
+# AGENTS.md — ejemplo
+
+Proyecto de ejemplo para el harness con subagente.
+
+## Stack
+
+- Pendiente: lenguaje, framework y versión.
+
+## Comandos
+
+- `npm test` — ejecuta los tests.
+- `npm run lint` — ejecuta el lint.
+
+## Reglas
+
+- No instalar dependencias sin aprobación.
+- Todo cambio lleva su test.
+- Las revisiones se delegan al subagente `reviewer`; no se revisa el propio trabajo.

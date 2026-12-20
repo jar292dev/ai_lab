@@ -57,7 +57,7 @@ Los títulos y enlaces salen del índice del curso. Solo se abrió la primera le
 
 ## Qué cubre en el lab
 
-- [Claude Code (producto)](../../herramientas/claude-code/README.md) — configuración y automatización.
+- [Claude Code (producto)](../../herramientas/anthropic/claude-code/README.md) — configuración y automatización.
 - [Hooks](../../componentes/hooks/README.md) — lección de hooks.
 - [Permisos](../../componentes/permisos/README.md) — modos de permisos.
 - [Memoria y contexto](../../componentes/memoria/README.md) — CLAUDE.md.

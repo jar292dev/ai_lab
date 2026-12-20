@@ -9,42 +9,40 @@ version: <versión del curso o fecha de consulta>
 
 # <Nombre del curso>
 
-> Resumen con palabras propias. No copiar texto del curso.
+> Indica si la nota es un esquema o un resumen. Resume solo el material consultado y usa palabras propias.
 
 ## En una frase
 
 <qué enseña y para quién>
 
-## Objetivos de aprendizaje
+## Datos del curso
 
-- <...>
+- **Público y requisitos previos:** <lo que declara el curso>
+- **Objetivos:** <qué aprenderá la persona>
+- **Material consultado:** <lecciones, lecturas o vídeos que se pudieron revisar>
 
 ## Módulos
 
-| Módulo | Idea principal | Nota |
-|---|---|---|
-| 1. <...> | <...> | [01-<slug>.md](01-<slug>.md) |
+| Módulo o lección | Idea principal |
+|---|---|
+| 1. <título> | <qué cubre, con enlace oficial si está disponible> |
 
 ## Conceptos clave
 
-Ver [conceptos-clave.md](conceptos-clave.md). Los términos se definen en el [glosario](../../glosario/README.md).
+Explica aquí los conceptos que aporta el curso. Usa el [glosario](../../GLOSARIO.md) para las definiciones generales.
 
 ## Qué cubre en el lab
 
 Cada curso enlaza de vuelta a lo que desarrolla, con una línea de motivo por enlace:
 
-- [<componente, estándar o término>](<ruta relativa>) — <qué parte del curso lo cubre>
+- <Enlace a la nota o al componente del lab, con el motivo de la relación.>
 
 ## Qué he aplicado
 
-- [<experimento o ejemplo>](<ruta relativa>) — <qué se probó>
+- <Enlace a la prueba o al ejemplo, si existe, y resultado observado.>
 
-<!-- retroenlaces:inicio -->
-<!-- retroenlaces:fin -->
+## Relacionado
+
+- [Ruta de aprendizaje](../ruta-de-aprendizaje.md) sitúa el curso en el itinerario.
 
 [← Volver a cursos](../README.md)
-
----
-
-_En cada módulo (`01-<slug>.md`, `02-<slug>.md`...), la miga de pan lleva un nivel más y el pie es:_
-`← [Anterior](0N-<slug>.md) · [Índice](00-resumen.md) · [Siguiente](0N-<slug>.md) →`

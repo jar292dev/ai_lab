@@ -5,7 +5,7 @@ fuente: https://code.claude.com/docs/en/agent-sdk
 version: Claude Agent SDK para TypeScript (@anthropic-ai/claude-agent-sdk 0.3.334)
 ---
 
-[AI Lab](../../../../README.md) › [Herramientas](../../../README.md) › [Agent SDK](../../README.md) › [Ejemplos](../README.md) › Orquestador de tareas
+[AI Lab](../../../../../README.md) › [Herramientas](../../../../README.md) › [Anthropic](../../../README.md) › [Agent SDK](../../README.md) › [Ejemplos](../README.md) › Orquestador de tareas
 
 # Orquestador de tareas
 
@@ -103,9 +103,9 @@ El recorrido de una tarea:
 
 - [Flujo de tareas automatizado](../../flujo-de-tareas-automatizado.md) — el diseño que implementa este ejemplo y sus límites.
 - [Qué es el Agent SDK](../../que-es-el-agent-sdk.md) — las opciones y los resultados que usa `etapa.ts`.
-- [Diagrama: flujo agéntico de tareas](../../../../diagramas/flujo-agentico-de-tareas.md) — el recorrido de una tarea.
-- [Harness](../../../../componentes/harness/README.md) — `dot-claude/` es un harness mínimo: instrucciones, agentes y permisos.
-- [Subagentes](../../../../componentes/subagentes/README.md) — cada fichero de `agents/` es un agente con herramientas y contexto propios.
+- [Diagrama: flujo agéntico de tareas](../../../../../diagramas/flujo-agentico-de-tareas.md) — el recorrido de una tarea.
+- [Harness](../../../../../componentes/harness/README.md) — `dot-claude/` es un harness mínimo: instrucciones, agentes y permisos.
+- [Subagentes](../../../../../componentes/subagentes/README.md) — cada fichero de `agents/` es un agente con herramientas y contexto propios.
 
 <!-- retroenlaces:inicio -->
 <!-- retroenlaces:fin -->

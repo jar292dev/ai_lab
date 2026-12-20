@@ -1,0 +1,24 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      // Local: OpenCode arranca el comando y habla MCP por stdio.
+      "everything": {
+        "type": "local",
+        "command": ["npx", "-y", "@modelcontextprotocol/server-everything"],
+        "cwd": "."
+      },
+      // Remoto: URL absoluta y OAuth por defecto; no hay clave en el fichero.
+      "sentry": {
+        "type": "remote",
+        "url": "https://mcp.sentry.dev/mcp"
+      },
+      // Configurado pero sin conectar: no consume contexto.
+      "playwright": {
+        "type": "local",
+        "command": ["bunx", "@playwright/mcp"],
+        "disabled": true
+      }
+    }
+  }
+}

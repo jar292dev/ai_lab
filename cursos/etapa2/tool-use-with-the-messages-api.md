@@ -65,7 +65,7 @@ Los títulos y enlaces salen del índice del curso. Solo se abrió la primera le
 
 ## Qué cubre en el lab
 
-- [Claude API](../../herramientas/claude-api/README.md) — uso de herramientas desde la API.
+- [Claude API](../../herramientas/anthropic/claude-api/README.md) — uso de herramientas desde la API.
 - [Agentes](../../componentes/agentes/README.md) — herramientas como base de los agentes.
 
 ## Relacionado

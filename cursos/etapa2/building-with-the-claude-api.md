@@ -143,8 +143,9 @@ Los títulos y enlaces salen del índice del curso. Solo se abrió la primera le
 
 ## Qué cubre en el lab
 
-- [Claude API](../../herramientas/claude-api/README.md) — es el curso base de este tema.
+- [Claude API](../../herramientas/anthropic/claude-api/README.md) — es el curso base de este tema.
 - [MCP](../../componentes/mcp/README.md) — bloque de MCP.
+- [Embeddings y RAG](../../fundamentos/embeddings-y-rag.md) — fundamentos de la recuperación de información.
 - [Agentes](../../componentes/agentes/README.md) — bloque de agentes y flujos de trabajo.
 
 ## Relacionado

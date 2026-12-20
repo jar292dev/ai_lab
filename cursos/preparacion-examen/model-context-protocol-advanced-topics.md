@@ -60,7 +60,6 @@ Los títulos y enlaces salen del índice del curso. Solo se abrió la primera le
 ## Qué cubre en el lab
 
 - [MCP](../../componentes/mcp/README.md) — concepto y ejemplos.
-- [Estándares](../../estandares/README.md) — la especificación de MCP.
 
 ## Relacionado
 

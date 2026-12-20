@@ -5,7 +5,7 @@ fuente: https://code.claude.com/docs/en/agent-sdk
 version: Claude Agent SDK para TypeScript (@anthropic-ai/claude-agent-sdk 0.3.334)
 ---
 
-[AI Lab](../../README.md) › [Herramientas](../README.md) › Agent SDK
+[AI Lab](../../../README.md) › [Herramientas](../../README.md) › [Anthropic](../README.md) › Agent SDK
 
 # Agent SDK
 
@@ -24,8 +24,8 @@ Ver [ejemplos/](ejemplos/README.md).
 
 ## Relacionado
 
-- [Harness](../../componentes/harness/README.md) — el Agent SDK es un harness listo para embeber.
-- [Subagentes](../../componentes/subagentes/README.md) — el SDK define y delega en subagentes por código o desde `.claude/agents/`.
+- [Harness](../../../componentes/harness/README.md) — el Agent SDK es un harness listo para embeber.
+- [Subagentes](../../../componentes/subagentes/README.md) — el SDK define y delega en subagentes por código o desde `.claude/agents/`.
 - [Claude Code](../claude-code/README.md) — el producto del que el SDK toma su agente y su configuración.
 
 <!-- retroenlaces:inicio -->

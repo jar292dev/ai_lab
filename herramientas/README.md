@@ -9,16 +9,14 @@ version: n/a
 
 # Herramientas
 
-Los productos de Anthropic y cómo se usan en concreto: instalación, configuración, límites y particularidades de cada uno. Los conceptos con los que se construye un sistema (agentes, skills, hooks...) están en [componentes/](../componentes/README.md).
+Guías de instalación, configuración y uso de productos y SDK, agrupadas por proveedor.
 
-| Herramienta | Para qué |
+| Proveedor | Herramientas |
 |---|---|
-| [claude-api/](claude-api/README.md) | Messages API, tool use, caching, streaming y modelos |
-| [claude-code/](claude-code/README.md) | Instalación, CLI, ajustes y permisos de Claude Code |
-| [agent-sdk/](agent-sdk/README.md) | Construir agentes con código usando el Agent SDK |
+| [Anthropic](anthropic/README.md) | Claude API, Claude Code y Agent SDK |
 
 ## Reglas de esta carpeta
 
 - **Aquí va lo específico del producto**; el concepto y sus ejemplos viven en [componentes/](../componentes/README.md). Cada uno enlaza al otro y no repite contenido.
-- **Una herramienta nueva se añade cuando haya algo que documentar**, con su `README.md` según el formato de las demás y una fila en la tabla de arriba.
+- Cada herramienta se documenta en `herramientas/<proveedor>/<herramienta>/` y se enlaza desde el índice del proveedor.
 - Los nombres de modelo, las versiones y los precios se contrastan con la documentación oficial antes de escribirlos.

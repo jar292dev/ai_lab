@@ -9,7 +9,7 @@ version: n/a
 
 # Componentes
 
-Las piezas con las que se construye un sistema con Claude. Cada carpeta tiene su `README.md` (definición, cuándo usarlo, anatomía), documentos por tema y una carpeta `ejemplos/`.
+Las piezas con las que se construye un sistema agéntico. Cada carpeta explica su componente y recoge los documentos y ejemplos disponibles.
 
 | Componente | Para qué |
 |---|---|
@@ -26,10 +26,17 @@ Las piezas con las que se construye un sistema con Claude. Cada carpeta tiene su
 
 ## Guía de decisión
 
-_Pendiente de redactar tras contrastar con la documentación oficial._ Será una tabla de «necesito X → uso Y» que compare skill, subagente, hook, comando y MCP, con el criterio que decide cada caso. Hasta entonces, no se afirma ningún criterio de memoria.
+| Necesidad | Componente | Criterio |
+|---|---|---|
+| Reutilizar un procedimiento en tareas similares | [Skill](skills/README.md) | El agente debe reconocer cuándo necesita el procedimiento y cargarlo en ese momento. |
+| Delegar una revisión u otra tarea acotada | [Subagente](subagentes/README.md) | La tarea se puede ejecutar con contexto propio y devolver un resultado delimitado. |
+| Aplicar una comprobación al producirse un evento | [Hook](hooks/README.md) | La ejecución depende de un punto del ciclo, como antes de invocar una herramienta o después de editar. |
+| Iniciar un flujo repetible de forma explícita | [Comando](comandos/README.md) | La persona decide cuándo ejecutar el flujo y con qué parámetros. |
+| Acceder a datos o herramientas externos | [MCP](mcp/README.md) | La aplicación necesita consumir capacidades que expone un servidor compatible. |
+| Limitar qué acciones puede ejecutar un agente | [Permisos](permisos/README.md) | El entorno debe aplicar el límite cada vez que se solicita la acción. |
 
 ## Reglas de esta carpeta
 
-- El concepto y los ejemplos viven aquí; lo específico del producto, en [herramientas/](../herramientas/README.md) ([claude-code/](../herramientas/claude-code/README.md), [claude-api/](../herramientas/claude-api/README.md)...).
+- El concepto y los ejemplos viven aquí; lo específico del producto, en [herramientas/](../herramientas/README.md) ([claude-code/](../herramientas/anthropic/claude-code/README.md), [claude-api/](../herramientas/anthropic/claude-api/README.md)...).
 - Un ejemplo de una sola pieza va en `ejemplos/` de su componente. Los que combinan varias piezas, en [harness/ejemplos/](harness/ejemplos/).
 - Los ejemplos no se activan dentro del lab: usan `dot-claude/` y `CLAUDE.ejemplo.md`. Ver [harness/ejemplos/README.md](harness/ejemplos/README.md).

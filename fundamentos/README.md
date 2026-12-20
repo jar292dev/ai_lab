@@ -9,7 +9,7 @@ version: n/a
 
 # Fundamentos
 
-Conceptos generales de IA y LLMs: cómo funciona un modelo, tokens, ventana de contexto, prompting, límites y alucinaciones, seguridad y ética. Los términos clave se definen en el [glosario](../glosario/README.md).
+Conceptos generales de IA y LLMs: cómo funciona un modelo, tokens, ventana de contexto, prompting, límites y alucinaciones, seguridad y ética. Los términos clave se definen en el [glosario](../GLOSARIO.md).
 
 ## Documentos
 
@@ -20,3 +20,5 @@ Conceptos generales de IA y LLMs: cómo funciona un modelo, tokens, ventana de c
 | [Contexto y ventana de contexto](contexto.md) | Qué entra en el contexto, qué pasa al llenarse la ventana y cómo se gestiona |
 | [Prompting](prompting.md) | Cómo formular lo que se pide a un modelo: antes de escribir, técnicas y errores típicos |
 | [Límites y alucinaciones](limites-y-alucinaciones.md) | Qué es una alucinación, por qué ocurre, otros límites del modelo y cómo reducirlas |
+| [Ajuste fino, destilación y cuantización](modelos-y-entrenamiento.md) | Cómo especializar un modelo, transferir comportamiento o reducir su huella de memoria |
+| [Embeddings y RAG](embeddings-y-rag.md) | Recuperación de información y evaluación de sus resultados |

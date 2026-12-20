@@ -5,7 +5,7 @@ fuente: https://code.claude.com/docs/en/agent-sdk (y sus páginas typescript, ag
 version: Claude Agent SDK para TypeScript (@anthropic-ai/claude-agent-sdk 0.3.334)
 ---
 
-[AI Lab](../../README.md) › [Herramientas](../README.md) › [Agent SDK](README.md) › Qué es el Agent SDK
+[AI Lab](../../../README.md) › [Herramientas](../../README.md) › [Anthropic](../README.md) › [Agent SDK](README.md) › Qué es el Agent SDK
 
 # Qué es el Agent SDK
 
@@ -100,8 +100,8 @@ Se definen por código (`agents`) o con ficheros en `.claude/agents/`. Para que 
 
 - [Flujo de tareas automatizado](flujo-de-tareas-automatizado.md) — cómo se usan estas opciones para encadenar etapas sin supervisión.
 - [Orquestador de tareas (ejemplo)](ejemplos/orquestador-de-tareas/README.md) — las opciones de arriba, aplicadas en código.
-- [Harness](../../componentes/harness/README.md) — el concepto: instrucciones, herramientas y permisos alrededor del modelo.
-- [Subagentes](../../componentes/subagentes/README.md) — el concepto de delegar en un agente con contexto propio.
+- [Harness](../../../componentes/harness/README.md) — el concepto: instrucciones, herramientas y permisos alrededor del modelo.
+- [Subagentes](../../../componentes/subagentes/README.md) — el concepto de delegar en un agente con contexto propio.
 - [Claude Code](../claude-code/README.md) — la CLI, el otro modo de usar el mismo agente.
 
 <!-- retroenlaces:inicio -->
