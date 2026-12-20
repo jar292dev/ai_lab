@@ -1,0 +1,6 @@
+{
+  "$schema": "https://antigravity.google/schemas/agy-settings.json",
+  "model": "auto",
+  "theme": "system",
+  "telemetry": false
+}

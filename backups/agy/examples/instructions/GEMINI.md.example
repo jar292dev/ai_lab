@@ -1,0 +1,9 @@
+# Directrices del Asistente — GEMINI.md
+
+Directrices complementarias para el modelo y flujos de trabajo específicos en Antigravity.
+
+## Directrices de Desarrollo
+
+- Mantener la integridad de los archivos de documentación y comentarios existentes.
+- Utilizar rutas portables compatibles tanto con entornos POSIX (Linux/macOS) como Windows.
+- Diseñar configuraciones declarativas modulares y extensibles.

@@ -1,0 +1,14 @@
+{
+  "inherits": [
+    {
+      "path": "~/shared-skills/skills.json",
+      "include_only": ["linter-skill"],
+      "exclude": ["deprecated-skill"]
+    }
+  ],
+  "entries": [
+    {
+      "path": "~/personal-skills"
+    }
+  ]
+}

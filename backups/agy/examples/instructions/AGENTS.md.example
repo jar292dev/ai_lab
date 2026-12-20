@@ -1,0 +1,15 @@
+# Instrucciones Globales para Agentes — Antigravity (agy)
+
+Este archivo define las directrices globales, estándares de desarrollo y flujos de trabajo compartidos para los agentes en este entorno.
+
+## Principios Generales
+
+- **Cero dependencias innecesarias**: Priorizar la biblioteca estándar del lenguaje cuando sea viable.
+- **Claridad y mantenibilidad**: Código autodocumentado, con pruebas unitarias exhaustivas y manejo explícito de errores.
+- **Seguridad**: Nunca versionar secretos, claves de API, tokens de autenticación o información confidencial.
+
+## Pautas de Interacción
+
+1. Analizar el contexto del proyecto antes de realizar modificaciones.
+2. Seguir las convenciones de nombres y arquitectura existentes en el repositorio.
+3. Ejecutar las pruebas pertinentes tras cada cambio significativo para asegurar la estabilidad.

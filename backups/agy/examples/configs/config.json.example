@@ -1,0 +1,7 @@
+{
+  "plugins": {
+    "my-plugin": {
+      "enabled": true
+    }
+  }
+}
