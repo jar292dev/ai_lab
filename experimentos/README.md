@@ -9,10 +9,27 @@ version: n/a
 
 # Experimentos
 
-Pruebas propias para convertir lo leído en evidencia. Un directorio por experimento, `NNN-<slug>/`, con un `README.md` según la plantilla [_meta/plantillas/experimento.md](../_meta/plantillas/experimento.md): hipótesis, método, resultado y conclusión, con el modelo y la fecha en que se hizo. El código, en TypeScript y autocontenido; si gasta tokens, lo avisa.
+Zona para probar herramientas agénticas y sus configuraciones, desde una exploración inicial hasta un experimento reproducible. Aquí se pueden comparar herramientas con la misma tarea o probar instrucciones, agentes, skills, hooks, permisos, MCP y memoria.
+
+## Herramientas
+
+| Carpeta | Herramienta |
+|---|---|
+| [antigravity/](antigravity/) | Google Antigravity |
+| [claude/](claude/) | Claude Code |
+| [codex/](codex/) | OpenAI Codex |
+| [opencode/](opencode/README.md) | OpenCode |
+
+Crea cada prueba en `<herramienta>/NNN-<slug>/`. Si aporta un resultado, código reutilizable o una lección, documenta la hipótesis, el método, el resultado y la conclusión con la [plantilla de experimento](../_meta/plantillas/experimento.md). Registra la fecha, la herramienta y el modelo usados. Mantén el código autocontenido e indica si la ejecución consume tokens.
+
+Usa variables de entorno para las credenciales y conserva las configuraciones de ejemplo con nombres inactivos. Actívalas únicamente en un proyecto de prueba.
 
 ## Índice
 
-| Nº | Experimento | Estado |
+| Herramienta | Experimento | Estado |
 |---|---|---|
-| — | _Aún no hay experimentos_ | — |
+| OpenCode | [001 — Prototipo de harness con bucle agéntico](opencode/001-harness-bucle-agentico/README.md) | Pruebas locales superadas, integración pendiente |
+
+## Relacionado
+
+- [Harness](../componentes/harness/README.md) describe las piezas que se pueden probar aquí.

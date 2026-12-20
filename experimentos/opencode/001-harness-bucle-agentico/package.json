@@ -1,0 +1,22 @@
+{
+  "name": "harness-bucle-agentico",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "loop": "node --env-file-if-exists=.env harness/main.ts",
+    "loop:once": "node --env-file-if-exists=.env harness/main.ts --once",
+    "test": "node --test harness/graph.test.ts harness/runner.test.ts",
+    "lint": "tsc --noEmit",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@opencode/client": "^2.6.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}

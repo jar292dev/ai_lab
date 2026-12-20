@@ -5,7 +5,7 @@ fuente: <de dónde sale la idea>
 version: <modelo y versión de herramienta usados>
 ---
 
-[AI Lab](../../README.md) › [Experimentos](../README.md) › <NNN> — <Título>
+[AI Lab](../../../README.md) › [Experimentos](../../README.md) › <Herramienta> › <NNN> — <Título>
 
 # <NNN> — <Título>
 
@@ -33,9 +33,9 @@ version: <modelo y versión de herramienta usados>
 
 - [<componente, curso o término>](<ruta relativa>) — <qué idea pone a prueba>
 
-Al terminar, añade el experimento al índice de [experimentos/](../README.md).
+Al terminar, añade el experimento al índice de [experimentos/](../../README.md).
 
 <!-- retroenlaces:inicio -->
 <!-- retroenlaces:fin -->
 
-[← Volver a experimentos](../README.md)
+[← Volver a experimentos](../../README.md)
